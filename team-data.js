@@ -21,22 +21,22 @@ const currentMemberOrder=role=>{
   return 4;
 };
 const alumniGroups=[
-['Postdoctoral Researchers',[['Xuesong Zhang','SUSTech Presidential Postdoctoral Fellow, 2024.07 - 2026.12']]],
-['PhD Students',[['Ashfaque Khowaja, اشفاق خواجه','Ph.D. Alumna, 2024.09. - 2025.12.']]],
-['Master\'s Students',[['Kaihan Wang','Master 2026'],['Yingjie Chang','Master 2026'],['Zezheng Guan','Master 2026'],['Bocheng Zhong','Master 2026'],['Yuxin Ma 马雨欣','Master 2025, 2022.09. - 2025.07.'],['Yilong Lin 林毅龙','Master 2025, 2022.09. - 2025.07.'],['Peng Zhang 张鹏','Master 2025, 2022.09. - 2025.07.'],['Haoran Ding 丁浩然','Master 2025, 2022.09. - 2025.07.']]],
+['Postdoctoral Researchers',[['Xuesong Zhang','SUSTech Presidential Postdoctoral Fellow']]],
+['PhD Students',[['Ashfaque Khowaja, اشفاق خواجه','Ph.D., December 2025']]],
+['Master\'s Students',[['Kaihan Wang','Master 2026'],['Yingjie Chang','Master 2026'],['Zezheng Guan','Master 2026'],['Bocheng Zhong','Master 2026'],['Yuxin Ma 马雨欣','Master 2025'],['Yilong Lin 林毅龙','Master 2025'],['Peng Zhang 张鹏','Master 2025'],['Haoran Ding 丁浩然','Master 2025']]],
 ['RAs & Visiting Students',[['Yuanyuan Bao','Visiting Student, Université Claude Bernard Lyon 1'],['Kanyu Chen','Visiting Student, Keio University'],['Junyu Chen','Research Assistant, University of Tokyo'],['Han Shi','Visiting Student, Fudan University'],['Cedric Honnet','Visiting Student, MIT CSAIL + Media Lab'],['Qunzhi Jin','Visiting Student, Dalian Minzu University'],['Subin Kwak','Visiting Student, Hanyang University'],['PiaoHong Wang','Visiting Student, CityU HK']]],
 ['Undergraduate Interns',[['Xinan Yang','Undergraduate Intern, SUSTech'],['Gu Yujie','Undergraduate Intern, Zhejiang University of Technology'],['Sirui Wang','Undergraduate Intern, NYU'],['Umid Nazarov','Undergraduate Intern, WIUT'],['Zhiming Zhang','Undergraduate Intern, SUSTech'],['Sophia J Wang','Undergraduate Intern, MIT'],['Ke Ding','Undergraduate Intern, UNNC'],['Ruxiao Chen','Undergraduate Intern, Shandong University'],['Feiyu Huang','Undergraduate Intern, HIT(Shenzhen)'],['Zhao Yong','Undergraduate Intern, SUSTech'],['Zhou Qijunxiao','Undergraduate Intern, SUSTech'],['Ye Zi','Undergraduate Intern, SUSTech'],['Ji Jiali','Undergraduate Intern, SUSTech']]]
 ];
 alumniGroups.find(([heading])=>heading==='RAs & Visiting Students')[1].unshift(
-  ['Yuxuan Ma','Visiting Student, NYU, 2026.06 - 2026.08'],
-  ['Zhaohan (Chester) Pan','Visiting Student, Stanford, 2026.02 - 2026.08'],
-  ['Duy Nam Ly','Visiting Student, University of Science (VNUHCM), 2026.01 - 2026.08'],
+  ['Yuxuan Ma','Visiting Student, NYU'],
+  ['Zhaohan (Chester) Pan','Visiting Student, Stanford'],
+  ['Duy Nam Ly','Visiting Student, University of Science (VNUHCM)'],
   ['Hanzhong Luo','Visiting Student, Tsinghua University'],
   ['Jiale Chen','Research Assistant'],
   ['Xuehan Huang','Visiting Student, The University of Hong Kong']
 );
 alumniGroups.find(([heading])=>heading==='Undergraduate Interns')[1].unshift(
-  ['Jizeng Wang','Undergraduate Intern, SUSTech, 2025.11 - 2026.08'],
+  ['Jizeng Wang','Undergraduate Intern, SUSTech'],
   ['Anna Surovkova','Undergraduate Intern, Masaryk University']
 );
 const master2025Names=['Yuxin Ma','Yilong Lin','Peng Zhang','Haoran Ding'];
