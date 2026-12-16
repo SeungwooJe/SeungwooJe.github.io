@@ -9,7 +9,7 @@ team.push(
   ['Changyan Xu','Master’s Student','changyan-xu.jpg','']
 );
 const alumni2026=['Kaihan Wang','Yingjie Chang','Zezheng Guan','Bocheng Zhong'];
-const formerMembers=[...alumni2026,'Jiale Chen','Anna Surovkova','Xuehan Huang','Hanzhong Luo'];
+const formerMembers=[...alumni2026,'Xuesong Zhang','Jiale Chen','Anna Surovkova','Xuehan Huang','Hanzhong Luo'];
 const websiteIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5"></path><path d="M6.5 9.5V20h11V9.5M10 20v-6h4v6"></path></svg>`;
 const card=([name,role,img,url])=>`<article class="team-card">${img?`<img src="assets/members/${img}" alt="Portrait of ${name}" loading="lazy">`:`<div class="team-photo-placeholder" role="img" aria-label="Photo placeholder for ${name}">${name.split(/\s+/).map(part=>part[0]).join('').slice(0,2)}</div>`}<div class="team-name-row"><h2>${name}</h2>${url?`<a class="team-homepage" href="${url}"${url.startsWith('http')?' target="_blank" rel="noopener"':''} aria-label="Visit ${name}'s website" title="Personal website">${websiteIcon}</a>`:''}</div><p>${role}</p></article>`;
 const currentMemberOrder=role=>{
@@ -21,6 +21,7 @@ const currentMemberOrder=role=>{
   return 4;
 };
 const alumniGroups=[
+['Postdoctoral Researchers',[['Xuesong Zhang','SUSTech Presidential Postdoctoral Fellow, 2024.07 - 2026.12']]],
 ['PhD Students',[['Ashfaque Khowaja, اشفاق خواجه','Ph.D. Alumna, 2024.09. - 2025.12.']]],
 ['Master\'s Students',[['Kaihan Wang','Master 2026'],['Yingjie Chang','Master 2026'],['Zezheng Guan','Master 2026'],['Bocheng Zhong','Master 2026'],['Yuxin Ma 马雨欣','Master 2025, 2022.09. - 2025.07.'],['Yilong Lin 林毅龙','Master 2025, 2022.09. - 2025.07.'],['Peng Zhang 张鹏','Master 2025, 2022.09. - 2025.07.'],['Haoran Ding 丁浩然','Master 2025, 2022.09. - 2025.07.']]],
 ['RAs & Visiting Students',[['Yuanyuan Bao','Visiting Student, Université Claude Bernard Lyon 1'],['Kanyu Chen','Visiting Student, Keio University'],['Junyu Chen','Research Assistant, University of Tokyo'],['Han Shi','Visiting Student, Fudan University'],['Cedric Honnet','Visiting Student, MIT CSAIL + Media Lab'],['Qunzhi Jin','Visiting Student, Dalian Minzu University'],['Subin Kwak','Visiting Student, Hanyang University'],['PiaoHong Wang','Visiting Student, CityU HK']]],
