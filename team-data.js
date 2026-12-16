@@ -1,13 +1,12 @@
 const director=['Seungwoo Je','Director, Assistant Professor','seungwoo.jpg','seungwoo.html'];
 const team=[
-['Xuesong Zhang','Postdoctoral Researcher','xuesong.jpg','https://hcisong.github.io/'],['Qianyuan Zou','Postdoctoral Researcher','qianyuan.png',''],['Tianze Xie','PhD Student','tianze.jpg','https://tiaraaaaaa.github.io/'],['Weitao Jiang','PhD Student','weitao.jpg','https://portfolio-weitao.vercel.app/'],['Shenshen Lei','PhD Student','shenshen.jpg',''],['Zhicheng Wang','PhD Student','zhicheng.jpg','https://zhicheng_wang.gitlab.io/'],['Kaihan Wang','Master’s Student','kaihan.webp',''],['Yingjie Chang','Master’s Student','yingjie.jpg',''],['Zezheng Guan','Master’s Student','zezheng.webp',''],['Zhuoran Wang','Master’s Student','zhuoran.jpg',''],['Bocheng Zhong','Master’s Student','bocheng.jpg',''],['Jiaxi Hu','Master’s Student','jiaxi.jpg',''],['Jiale Chen','Researcher, Mechanical Design','jiale.jpg',''],['Xuelin Li','Group Coordinator, Administration','xuelin.jpg',''],['Hanzhong Luo','Visiting Student','hanzhong.jpg',''],['Jizeng Wang','Undergraduate Intern','jizeng.jpg',''],['Anna Surovkova','Undergraduate Intern','anna.png',''],['Xuehan Huang','Visiting Student','xuehan.jpg',''],['Zhaohan (Chester) Pan','Visiting Student','chester.png',''],['Duy Nam Ly','Visiting Student','duynam.jpg','']];
+['Xuesong Zhang','Postdoctoral Researcher','xuesong.jpg','https://hcisong.github.io/'],['Qianyuan Zou','Postdoctoral Researcher','qianyuan.png',''],['Tianze Xie','PhD Student','tianze.jpg','https://tiaraaaaaa.github.io/'],['Weitao Jiang','PhD Student','weitao.jpg','https://portfolio-weitao.vercel.app/'],['Shenshen Lei','PhD Student','shenshen.jpg',''],['Zhicheng Wang','PhD Student','zhicheng.jpg','https://zhicheng_wang.gitlab.io/'],['Kaihan Wang','Master’s Student','kaihan.webp',''],['Yingjie Chang','Master’s Student','yingjie.jpg',''],['Zezheng Guan','Master’s Student','zezheng.webp',''],['Zhuoran Wang','Master’s Student','zhuoran.jpg',''],['Bocheng Zhong','Master’s Student','bocheng.jpg',''],['Jiaxi Hu','Master’s Student','jiaxi.jpg',''],['Jiale Chen','Researcher, Mechanical Design','jiale.jpg',''],['Xuelin Li','Group Coordinator, Administration','xuelin.jpg',''],['Hanzhong Luo','Visiting Student','hanzhong.jpg',''],['Anna Surovkova','Undergraduate Intern','anna.png',''],['Xuehan Huang','Visiting Student','xuehan.jpg','']];
 team.find(([name])=>name==='Qianyuan Zou')[3]='https://zouqianyuan.github.io/qianyuanzou/index.html#';
 team.push(
   ['Xinyi Pu','PhD Student','xinyi-pu.jpg','https://reneessense.github.io/Portfolio/'],
   ['Zixin Chen','PhD Student','zixin-chen.jpg',''],
   ['Guimeng Zhang','Master’s Student','guimeng-zhang.jpg',''],
-  ['Changyan Xu','Master’s Student','changyan-xu.jpg',''],
-  ['Yuxuan Ma','Visiting Student','yuxuan-ma.jpg','https://yuxuan-ma.vercel.app/']
+  ['Changyan Xu','Master’s Student','changyan-xu.jpg','']
 );
 const alumni2026=['Kaihan Wang','Yingjie Chang','Zezheng Guan','Bocheng Zhong'];
 const formerMembers=[...alumni2026,'Jiale Chen','Anna Surovkova','Xuehan Huang','Hanzhong Luo'];
