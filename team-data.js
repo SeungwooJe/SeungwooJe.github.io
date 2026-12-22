@@ -22,7 +22,7 @@ const currentMemberOrder=role=>{
 };
 const alumniGroups=[
 ['Postdoctoral Researchers',[['Xuesong Zhang','SUSTech Presidential Postdoctoral Fellow']]],
-['PhD Students',[['Ashfaque Khowaja, اشفاق خواجه','Ph.D., December 2025']]],
+['PhD Students',[['Ashfaque Khowaja','Former PhD Student']]],
 ['Master\'s Students',[['Kaihan Wang','Master 2026'],['Yingjie Chang','Master 2026'],['Zezheng Guan','Master 2026'],['Bocheng Zhong','Master 2026'],['Yuxin Ma 马雨欣','Master 2025'],['Yilong Lin 林毅龙','Master 2025'],['Peng Zhang 张鹏','Master 2025'],['Haoran Ding 丁浩然','Master 2025']]],
 ['RAs & Visiting Students',[['Yuanyuan Bao','Visiting Student, Université Claude Bernard Lyon 1'],['Kanyu Chen','Visiting Student, Keio University'],['Junyu Chen','Research Assistant, University of Tokyo'],['Han Shi','Visiting Student, Fudan University'],['Cedric Honnet','Visiting Student, MIT CSAIL + Media Lab'],['Qunzhi Jin','Visiting Student, Dalian Minzu University'],['Subin Kwak','Visiting Student, Hanyang University'],['PiaoHong Wang','Visiting Student, CityU HK']]],
 ['Undergraduate Interns',[['Xinan Yang','Undergraduate Intern, SUSTech'],['Gu Yujie','Undergraduate Intern, Zhejiang University of Technology'],['Sirui Wang','Undergraduate Intern, NYU'],['Umid Nazarov','Undergraduate Intern, WIUT'],['Zhiming Zhang','Undergraduate Intern, SUSTech'],['Sophia J Wang','Undergraduate Intern, MIT'],['Ke Ding','Undergraduate Intern, UNNC'],['Ruxiao Chen','Undergraduate Intern, Shandong University'],['Feiyu Huang','Undergraduate Intern, HIT(Shenzhen)'],['Zhao Yong','Undergraduate Intern, SUSTech'],['Zhou Qijunxiao','Undergraduate Intern, SUSTech'],['Ye Zi','Undergraduate Intern, SUSTech'],['Ji Jiali','Undergraduate Intern, SUSTech']]]
