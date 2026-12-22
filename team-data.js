@@ -28,6 +28,8 @@ const alumniGroups=[
 ['Undergraduate Interns',[['Xinan Yang','Undergraduate Intern, SUSTech'],['Gu Yujie','Undergraduate Intern, Zhejiang University of Technology'],['Sirui Wang','Undergraduate Intern, NYU'],['Umid Nazarov','Undergraduate Intern, WIUT'],['Zhiming Zhang','Undergraduate Intern, SUSTech'],['Sophia J Wang','Undergraduate Intern, MIT'],['Ke Ding','Undergraduate Intern, UNNC'],['Ruxiao Chen','Undergraduate Intern, Shandong University'],['Feiyu Huang','Undergraduate Intern, HIT(Shenzhen)'],['Zhao Yong','Undergraduate Intern, SUSTech'],['Zhou Qijunxiao','Undergraduate Intern, SUSTech'],['Ye Zi','Undergraduate Intern, SUSTech'],['Ji Jiali','Undergraduate Intern, SUSTech']]]
 ];
 alumniGroups.find(([heading])=>heading==='RAs & Visiting Students')[1].unshift(
+  ['Junwoo Nam','Visiting Student, Kyung Hee University'],
+  ['Ha Rok Jang','Visiting Student, Kyung Hee University'],
   ['Yuxuan Ma','Visiting Student, NYU'],
   ['Zhaohan (Chester) Pan','Visiting Student, Stanford'],
   ['Duy Nam Ly','Visiting Student, University of Science (VNUHCM)'],
