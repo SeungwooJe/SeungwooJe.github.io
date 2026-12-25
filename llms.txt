@@ -4,7 +4,7 @@
 
 - [Home](https://www.immersivedesignresearch.com/)
 - [Publications](https://www.immersivedesignresearch.com/publications.html): publication metadata, verified original abstracts, DOI links, BibTeX and verified PDF links according to publication type. Accepted papers are identified by status.
-- [BibTeX citations (63 records)](https://www.immersivedesignresearch.com/publications.bib): UTF-8 bibliography including clearly labeled accepted records, panels and magazine features. Missing data is omitted.
+- [BibTeX citations (57 published records)](https://www.immersivedesignresearch.com/publications.bib): UTF-8 bibliography for published records only; accepted-but-unpublished items and unpublished panel sessions are excluded. Missing data is omitted.
 - [Seungwoo Je](https://www.immersivedesignresearch.com/seungwoo.html): research profile and professional links.
 - [Team](https://www.immersivedesignresearch.com/people.html)
 - [News](https://www.immersivedesignresearch.com/news.html)
