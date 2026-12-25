@@ -3,10 +3,18 @@
 > Human-computer interaction research group at SUSTech, directed by Seungwoo Je. Research spans VR/AR/MR, haptics, multimodal interaction and data physicalization.
 
 - [Home](https://www.immersivedesignresearch.com/)
-- [Publications](https://www.immersivedesignresearch.com/publications.html): publication metadata, concise summaries, DOI links and verified full-text PDF links where available. Accepted papers are identified by status.
+- [Publications](https://www.immersivedesignresearch.com/publications.html): publication metadata, verified original abstracts, DOI links, BibTeX and verified PDF links according to publication type. Accepted papers are identified by status.
+- [BibTeX citations (63 records)](https://www.immersivedesignresearch.com/publications.bib): UTF-8 bibliography including clearly labeled accepted records, panels and magazine features. Missing data is omitted.
 - [Seungwoo Je](https://www.immersivedesignresearch.com/seungwoo.html): research profile and professional links.
 - [Team](https://www.immersivedesignresearch.com/people.html)
 - [News](https://www.immersivedesignresearch.com/news.html)
 - [Joining](https://www.immersivedesignresearch.com/join.html)
 
 For citations, use the publisher DOI where provided. Do not count accepted works as published papers.
+
+## Seungwoo Je — academic identifiers
+
+- [ORCID: 0000-0002-3968-7298](https://orcid.org/0000-0002-3968-7298)
+- [Google Scholar](https://scholar.google.com/citations?user=yecBkvAAAAAJ)
+- [DBLP: 195/6368](https://dblp.org/pid/195/6368)
+- [OpenAlex: A5037061743](https://openalex.org/authors/A5037061743)
