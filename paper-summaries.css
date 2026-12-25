@@ -1,0 +1,109 @@
+/* Abstract disclosure lives on its own aligned row. Never shift the venue when opened. */
+.paper > b { display:block !important; line-height:1.45; margin:0; }
+.paper > .paper-summary {
+  display:block;
+  margin: .3rem 0 0;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  font:inherit;
+  color:#555;
+}
+.paper-summary > summary {
+  display:flex;
+  width:fit-content;
+  max-width:100%;
+  align-items:center;
+  gap:.42rem;
+  min-height:25px;
+  padding:0;
+  cursor:pointer;
+  list-style:none;
+  font-size:13px;
+  font-weight:500;
+  line-height:1.45;
+  color:#626262;
+}
+.paper-summary > summary::-webkit-details-marker {display:none}
+.paper-summary > summary::before {
+  content:"";
+  display:inline-block;
+  flex:0 0 6px;
+  width:6px;height:6px;
+  border-right:1px solid currentColor;
+  border-bottom:1px solid currentColor;
+  transform:rotate(-45deg);
+  margin-left:1px;
+  transition:transform .16s ease;
+}
+.paper-summary[open] > summary::before {transform:rotate(45deg)}
+.paper-summary > summary:hover,.paper-summary > summary:focus-visible {color:#111;text-decoration:underline;text-decoration-color:#c7a900;text-underline-offset:3px}
+.paper-summary > summary:focus-visible {outline:2px solid #3965b0;outline-offset:3px;border-radius:2px}
+.paper-summary-body {
+  border-top:1px solid #e7e7e7;
+  padding:.65rem 0 .15rem;
+  margin:.4rem 0 .15rem;
+  width:100%;
+  max-width:76ch;
+  box-sizing:border-box;
+  overflow-wrap:anywhere;
+}
+.paper .paper-summary-body p {font-size:14.5px;line-height:1.65;color:#444;margin:0 0 .55rem!important;max-width:100%}
+.paper .paper-summary-body .abstract-heading {font-size:12px;font-weight:650;letter-spacing:.035em;text-transform:uppercase;color:#666;margin:0 0 .2rem!important}
+.paper .paper-summary-body .paper-abstract {margin-bottom:.9rem!important}
+.paper .paper-summary-body .paper-keywords {font-size:12.5px;line-height:1.5;color:#666;margin:0 0 .35rem!important}
+.paper .paper-summary-body .paper-evidence,.paper .paper-summary-body .paper-links,.paper .paper-summary-body .abstract-license {font-size:12px;line-height:1.5;color:#666;margin:0 0 .3rem!important}
+.paper .paper-summary-body .paper-evidence small {font-size:12px}
+.paper .paper-summary-body a {color:#3965b0;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){
+  .paper-summary > summary {min-height:32px}
+  .paper .paper-summary-body p {font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.paper-summary > summary::before {transition:none}}
+
+/* One consistent resource row, separate from the bibliographic venue.
+   The disclosure occupies the full row width so expanded text stays aligned. */
+.paper-resources {
+  display:grid;
+  grid-template-columns: 6.75rem minmax(0,1fr);
+  width:100%;
+  min-width:0;
+  margin:.3rem 0 0;
+  align-items:start;
+}
+.paper-resources > .paper-summary {
+  grid-column:1 / -1;
+  grid-row:1;
+  margin:0;
+  width:100%;
+  min-width:0;
+}
+.paper-resources > .paper-summary > summary {
+  max-width:6.5rem;
+}
+.paper-resource-links {
+  grid-column:2;
+  grid-row:1;
+  display:flex;
+  align-items:center;
+  gap:.65rem;
+  min-height:25px;
+  justify-self:start;
+  position:relative;
+  z-index:1;
+  font-size:13px;
+  line-height:1.45;
+}
+.paper .paper-resource-links .paper-doi {
+  font-size:13px;
+  margin:0;
+  color:#626262!important;
+  font-weight:500;
+  text-underline-offset:3px;
+}
+@media(max-width:640px){
+  .paper-resource-links{min-height:32px}
+}
+
+.paper .paper-resource-links .paper-pdf {font-size:13px;line-height:1.45;color:#626262!important;text-underline-offset:3px;text-decoration:underline;font-weight:500}
+.paper .paper-resource-links .paper-pdf:hover,.paper .paper-resource-links .paper-pdf:focus-visible {color:#3965b0!important}
